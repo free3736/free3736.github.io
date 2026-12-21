@@ -125,13 +125,15 @@ p.sec-sub{color:var(--muted);font-size:.95rem;margin:0 0 16px}
 .back-link{font-size:.86rem;margin:0 0 14px}
 
 /* 운영자 추천 AI 도구 초대 카드 (2026-12-21) */
-.invite-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:6px}
+.invite-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px;margin-top:6px}
 .invite{background:var(--paper);border:1px solid var(--line);border-left:4px solid var(--navy);border-radius:var(--radius);padding:20px 22px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:4px}
 .invite.bird{border-left-color:#03c75a}
 .invite.pickle{border-left-color:#5b5bd6}
+.invite.muse{border-left-color:#0866ff}
 .invite .invite-tag{align-self:flex-start;font-size:.78rem;font-weight:700;color:var(--navy-dark);background:var(--navy-soft);border:1px solid #c5d6e8;border-radius:999px;padding:3px 10px;margin-bottom:4px}
 .invite.bird .invite-tag{color:#0b6b36;background:var(--green-soft);border-color:#bfe3cf}
 .invite.pickle .invite-tag{color:#3b3b9e;background:#ececfb;border-color:#cfd0f3}
+.invite.muse .invite-tag{color:#0b4a9e;background:#e7f0ff;border-color:#c5d8fd}
 .invite h3{margin:2px 0 4px;font-size:1.1rem;letter-spacing:-.01em;line-height:1.42}
 .invite .invite-desc{margin:0;color:var(--ink-2);font-size:.93rem}
 .invite-steps{margin:8px 0 0;padding-left:20px;font-size:.87rem;color:var(--ink-2);line-height:1.75}
@@ -142,6 +144,8 @@ p.sec-sub{color:var(--muted);font-size:.95rem;margin:0 0 16px}
 .invite.bird .invite-btn:hover{background:#067a3a}
 .invite.pickle .invite-btn{background:#4b4bc4}
 .invite.pickle .invite-btn:hover{background:#3b3b9e}
+.invite.muse .invite-btn{background:#0a66d8}
+.invite.muse .invite-btn:hover{background:#0851ac}
 .invite .invite-url{margin:8px 0 0;font-size:.79rem;color:var(--muted);font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;word-break:break-all}
 .invite-disc{margin:12px 0 0;font-size:.81rem;color:var(--muted);line-height:1.6}
 @media (max-width:760px){.invite-grid{grid-template-columns:1fr}.invite{padding:16px}}
